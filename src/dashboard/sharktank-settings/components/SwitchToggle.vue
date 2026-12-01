@@ -29,9 +29,8 @@ const isVisible = computed({
         >
             <ipl-small-toggle
                 v-model="isVisible"
+                label="Homeland Edition"
             >
-                Homeland Edition<br>
-                <small>Toggle for the Homeland edition Icon</small>
             </ipl-small-toggle>
         </ipl-space>
     </div>

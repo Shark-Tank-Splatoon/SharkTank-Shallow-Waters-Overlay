@@ -1,0 +1,6 @@
+body {
+    margin: 8px !important;
+    padding: 0px;
+    background: var(--ipl-bg-secondary);
+    font-family: Roboto, sans-serif;
+}

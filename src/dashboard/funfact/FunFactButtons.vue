@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed } from 'vue';
-import { IplButton, IplTextarea } from '@iplsplatoon/vue-components';
+import { IplButton, IplTextarea, IplSpace } from '@iplsplatoon/vue-components';
 
 const funFact = nodecg.Replicant('FunFactData', {
     defaultValue: { text: '', isVisible: false }
@@ -39,18 +39,22 @@ async function funFactTimer(){
 
 <template>
     <div class="fun-fact-switch">
-        <ipl-textarea
-            v-model="funFactText"
-            name="funFactText"
-            placeholder="Did you know..."
-            label="Text"
-            :disabled="isVisible"
-        />
-        <IplButton
-            label="Show for 10 seconds"
-            async
-            @click="funFactTimer"
-        />
+        <ipl-space
+            color="primary"
+        >
+            <ipl-textarea
+                v-model="funFactText"
+                name="funFactText"
+                placeholder="Did you know..."
+                label="Text"
+                :disabled="isVisible"
+            />
+            <IplButton
+                label="Show for 10 seconds"
+                async
+                @click="funFactTimer"
+            />
+        </ipl-space>
     </div>
 </template>
 

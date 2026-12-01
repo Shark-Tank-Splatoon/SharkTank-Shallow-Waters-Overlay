@@ -54,24 +54,21 @@
                 "title": "Shark Tank Settings",
                 "width": 2,
                 "file": "dist/sharktankdashboard.html",
-                "workspace": "sharktank",
-                "headerColor": "#1E90FF"
+                "workspace": "sharktank"
             },
             {
                 "name": "EndSceneCommentators",
                 "title": "End Scene Commentators",
                 "width": 2,
                 "file": "end-scene-commentators/end-scene-commentators.html",
-                "workspace": "sharktank",
-                "headerColor": "#1E90FF"
+                "workspace": "sharktank"
             },
             {
                 "name": "ThemeSettings",
                 "title": "Look & Feel (Colours & Sizes)",
                 "width": 3,
                 "file": "theme-settings/theme-settings.html",
-                "workspace": "sharktank",
-                "headerColor": "#1E90FF"
+                "workspace": "sharktank"
             }
         ],
         "bundleDependencies": {
@@ -82,12 +79,13 @@
         "@iplsplatoon/vue-components": "^3.12.0",
         "@tourneyview/renderer": "0.8.0",
         "fitted-text": "^1.0.0",
-        "gsap": "^3.13.0"
+        "gsap": "^3.13.0",
+        "vite-plugin-nodecg": "^2.1.0"
     },
     "devDependencies": {
         "@vitejs/plugin-vue": "^6.0.11",
         "ts-nodecg": "^0.3.1",
-        "vite": "^8.3.8"
+        "vite": "^5.0.0"
     },
     "repository": "https://github.com/nodecg/nodecg.git",
     "license": "MIT"
