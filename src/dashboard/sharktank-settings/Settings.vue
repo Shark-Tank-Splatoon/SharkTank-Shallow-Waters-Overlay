@@ -4,7 +4,7 @@ import SwitchToggle from './Settings/SwitchToggle.vue/index.js';
 </script>
 
 <template>
-    <div class="panel">
+    <div class="app">
         <SwitchToggle />
     </div>
 </template>

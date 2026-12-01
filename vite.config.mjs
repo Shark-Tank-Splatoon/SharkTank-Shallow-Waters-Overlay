@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
 import { resolve } from 'node:path';
-import viteNodeCGPlugin from 'vite-plugin-nodecg';
+import NodeCGPlugin from 'vite-plugin-nodecg';
 
 const dashboardDir = resolve(process.cwd(), 'dashboard');
 
@@ -10,7 +10,9 @@ export default defineConfig({
     base: './',
     plugins: [
         vue(),
-        NodeCGPlugin()
+        NodeCGPlugin({
+            inputs: { 'dashboard/*.js': './src/dashboard/template.html' }
+        })
     ],
     build: {
         outDir: resolve(dashboardDir, 'dist'),
