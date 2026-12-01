@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed } from 'vue';
-import { IplSmallToggle } from '@iplsplatoon/vue-components';
+import { IplSmallToggle, IplSpace } from '@iplsplatoon/vue-components';
 
 const homelandEdition = nodecg.Replicant('HomelandEnabled', {
     defaultValue: { isVisible: false }
@@ -24,11 +24,15 @@ const isVisible = computed({
 
 <template>
     <div class="mode-switch">
-        <ipl-small-toggle
-            v-model="isVisible"
+        <ipl-space 
+            color="primary"
         >
-            Homeland Edition<br>
-            <small>Toggle for the Homeland edition Icon</small>
-        </ipl-small-toggle>
+            <ipl-small-toggle
+                v-model="isVisible"
+            >
+                Homeland Edition<br>
+                <small>Toggle for the Homeland edition Icon</small>
+            </ipl-small-toggle>
+        </ipl-space>
     </div>
 </template>
