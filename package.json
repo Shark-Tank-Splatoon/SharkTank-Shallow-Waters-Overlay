@@ -60,6 +60,7 @@
                 "name": "FunFact",
                 "title": "Fun Fact",
                 "file": "funfact/main.html",
+                "widt": 2,
                 "workspace": "sharktank"
             },
             {

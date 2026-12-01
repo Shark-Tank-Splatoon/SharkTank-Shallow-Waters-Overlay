@@ -15,7 +15,7 @@ permissions:
 
 env:
   # Folders your build writes to. Adjust to match your vite config / .gitignore.
-  BUILD_DIRS: 'dashboard graphics extension'
+  BUILD_DIRS: 'dashboard shared'
 
 jobs:
   build:

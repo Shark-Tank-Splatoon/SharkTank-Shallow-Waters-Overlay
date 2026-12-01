@@ -6,18 +6,15 @@ const homelandEdition = nodecg.Replicant('HomelandEnabled', {
     defaultValue: { isVisible: false }
 });
 
-const data = ref({ isVisible: false});
+const enabled = ref(false);
 homelandEdition.on('change', (newValue) => {
-    data.value = { ...newValue};
-})
+    enabled.value = Boolean(newValue);
+});
 
 const isVisible = computed({
-    get: () => data.value.isVisible,
-    set: (isVisible) => {
-        homelandEdition.value = {
-            ...(homelandEdition.value ?? {}),
-            isVisible
-        };
+    get: () => enabled.value,
+    set: (value) => {
+        homelandEdition.value = value;
     }
 });
 </script>
