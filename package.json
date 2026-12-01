@@ -53,7 +53,13 @@
                 "name": "SharkTankSettings",
                 "title": "Shark Tank Settings",
                 "width": 2,
-                "file": "dist/sharktankdashboard.html",
+                "file": "sharktank-settings/main.html",
+                "workspace": "sharktank"
+            },
+            {
+                "name": "FunFact",
+                "title": "Fun Fact",
+                "file": "funfact/main.html",
                 "workspace": "sharktank"
             },
             {

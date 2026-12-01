@@ -1,10 +1,10 @@
 <script setup>
-import SwitchToggle from './Settings/SwitchToggle.vue/index.js';
+import SwitchToggle from './components/SwitchToggle.vue';
 
 </script>
 
 <template>
-    <div class="app">
+    <div class="panel">
         <SwitchToggle />
     </div>
 </template>
