@@ -3,7 +3,7 @@ import { ref, computed } from 'vue';
 import { IplSmallToggle, IplSpace } from '@iplsplatoon/vue-components';
 
 const homelandEdition = nodecg.Replicant('HomelandEnabled', {
-    defaultValue: { isVisible: false }
+    defaultValue: false
 });
 
 const enabled = ref(false);
