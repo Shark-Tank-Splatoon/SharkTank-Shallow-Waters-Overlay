@@ -1,6 +1,6 @@
 import { createApp } from 'vue';
 import '@iplsplatoon/vue-components/style.css';
 import '../styles/global.css'
-import EventCasters from './components/EventCasters.vue';
+import FinalScene from './FinalScene.vue';
 
-createApp(EventCasters).mount('#app')
+createApp(FinalScene).mount('#app')
