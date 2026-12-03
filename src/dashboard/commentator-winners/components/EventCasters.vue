@@ -1,7 +1,7 @@
 <script setup>
 
 import { ref, watch } from 'vue';
-import { IplSpace, IplExpandingSpace, IplExpandingSpaceGroup, IplInput } from '@iplsplatoon/vue-components';
+import { IplExpandingSpace, IplExpandingSpaceGroup, IplInput } from '@iplsplatoon/vue-components';
 
 const EventCasters = nodecg.Replicant('EndCommentators', {
     defaultValue: [
@@ -26,7 +26,7 @@ watch(casters, (newCasters) => {
 
 <template>
 
-    <div class="event-casters">
+    <div>
         <ipl-expanding-space-group class="vertical-layout">
             <ipl-expanding-space
                 v-for="(caster, index) in casters"

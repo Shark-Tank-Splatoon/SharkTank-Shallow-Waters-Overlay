@@ -38,7 +38,7 @@ async function funFactTimer(){
 </script>
 
 <template>
-    <div class="fun-fact-switch">
+    <div>
         <ipl-space
             color="primary"
         >
@@ -57,11 +57,3 @@ async function funFactTimer(){
         </ipl-space>
     </div>
 </template>
-
-<style scoped>
-.fun-fact-switch {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-</style>

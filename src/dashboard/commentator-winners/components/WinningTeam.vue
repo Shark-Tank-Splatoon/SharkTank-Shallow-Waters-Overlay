@@ -20,7 +20,7 @@ const winningTeamText = computed({
 </script>
 
 <template>
-    <div class="winning-team-input">
+    <div>
         <ipl-space
             color="primary"
         >

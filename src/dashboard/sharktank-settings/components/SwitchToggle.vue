@@ -20,7 +20,7 @@ const isVisible = computed({
 </script>
 
 <template>
-    <div class="mode-switch">
+    <div>
         <ipl-space 
             color="primary"
         >

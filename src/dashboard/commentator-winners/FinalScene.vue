@@ -5,17 +5,8 @@ import WinningTeam from './components/WinningTeam.vue';
 </script>
 
 <template>
-    <div class="panel">
+    <div class="vertical-layout">
         <EventCasters />
-        <hr>
         <WinningTeam />
     </div>
 </template>
-
-<style scoped>
-.panel {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-</style>
