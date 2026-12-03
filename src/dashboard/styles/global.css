@@ -4,3 +4,8 @@ body {
     background: var(--ipl-bg-secondary);
     font-family: Roboto, sans-serif;
 }
+.vertical-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}

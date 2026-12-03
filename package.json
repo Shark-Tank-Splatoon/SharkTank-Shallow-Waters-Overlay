@@ -74,14 +74,6 @@
                 "headerColor": "#262F40"
             },
             {
-                "name": "EndSceneCommentators",
-                "title": "End Scene Commentators",
-                "width": 2,
-                "file": "end-scene-commentators/end-scene-commentators.html",
-                "workspace": "sharktank",
-                "headerColor": "#262F40"
-            },
-            {
                 "name": "ThemeSettings",
                 "title": "Look & Feel (Colours & Sizes)",
                 "width": 3,
