@@ -1,0 +1,40 @@
+{
+  "_index-!~{004}~.js": {
+    "file": "assets/index-DKy1ggBM.css",
+    "src": "_index-!~{004}~.js"
+  },
+  "_index-Bg57PdRS.js": {
+    "file": "assets/index-Bg57PdRS.js",
+    "name": "index",
+    "css": [
+      "assets/index-DKy1ggBM.css"
+    ]
+  },
+  "src/dashboard/commentator-winners/main.js": {
+    "file": "assets/main-CXovs4ba.js",
+    "name": "main",
+    "src": "src/dashboard/commentator-winners/main.js",
+    "isEntry": true,
+    "imports": [
+      "_index-Bg57PdRS.js"
+    ]
+  },
+  "src/dashboard/funfact/main.js": {
+    "file": "assets/main-SsWP66Dp.js",
+    "name": "main",
+    "src": "src/dashboard/funfact/main.js",
+    "isEntry": true,
+    "imports": [
+      "_index-Bg57PdRS.js"
+    ]
+  },
+  "src/dashboard/sharktank-settings/main.js": {
+    "file": "assets/main-B8zAy_sW.js",
+    "name": "main",
+    "src": "src/dashboard/sharktank-settings/main.js",
+    "isEntry": true,
+    "imports": [
+      "_index-Bg57PdRS.js"
+    ]
+  }
+}
