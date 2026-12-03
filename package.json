@@ -66,6 +66,14 @@
                 "headerColor": "#262F40"
             },
             {
+                "name": "FinalScene",
+                "title": "Final Scene",
+                "file": "commentator-winners/main.html",
+                "width": 2,
+                "workspace": "sharktank",
+                "headerColor": "#262F40"
+            },
+            {
                 "name": "EndSceneCommentators",
                 "title": "End Scene Commentators",
                 "width": 2,
